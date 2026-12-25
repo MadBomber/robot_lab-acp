@@ -1,0 +1,18 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Runs a demo: its client.rb starts agent.rb and talks to it.
+#
+#   bundle exec ruby examples/run 01_robot
+
+demos = Dir["#{__dir__}/*/client.rb"].map { |file| File.basename(File.dirname(file)) }.sort
+name  = ARGV.first&.chomp('/')
+
+abort <<~USAGE unless demos.include?(name)
+  Usage: run <demo-name> [arguments]
+
+  Available demos:
+    #{demos.join("\n  ")}
+USAGE
+
+exec(RbConfig.ruby, File.join(__dir__, name, 'client.rb'), *ARGV.drop(1))

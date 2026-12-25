@@ -1,0 +1,10 @@
+# frozen_string_literal: true
+# robot_lab-acp — runs robots in editors over the Agent Client Protocol.
+
+import_up "repo_dev.loki"
+
+class Tasks
+  @@gem_name ||= "robot_lab-acp".freeze
+
+  header "robot_lab-acp v#{gem_version} — Agent Client Protocol adapter"
+end

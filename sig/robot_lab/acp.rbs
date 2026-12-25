@@ -1,0 +1,13 @@
+module RobotLab
+  module ACP
+    VERSION: String
+
+    def self.agent: (?untyped runnable, **untyped) ?{ (untyped session) -> untyped } -> Agent
+    def self.run: (?untyped runnable, **untyped) ?{ (untyped session) -> untyped } -> void
+
+    class Agent
+      def initialize: (?untyped runnable, ?name: String?, ?version: String, ?title: String?, ?accepts: Array[Symbol]) ?{ (untyped session) -> untyped } -> void
+      def run: (?grace: Numeric) -> void
+    end
+  end
+end

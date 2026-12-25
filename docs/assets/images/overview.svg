@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="Helvetica, Arial, sans-serif" font-size="15" role="img" aria-label="Editor, robot_lab-acp and robot_lab, with the messages between them">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#94a3b8"/></marker></defs>
+  <g stroke-width="2">
+    <rect x="20" y="40" width="180" height="220" rx="12" fill="#1e3a5f" stroke="#60a5fa"/>
+    <rect x="370" y="40" width="190" height="220" rx="12" fill="#3b2a5c" stroke="#a78bfa"/>
+    <rect x="680" y="40" width="160" height="220" rx="12" fill="#14453a" stroke="#34d399"/>
+  </g>
+  <g fill="#f1f5f9" text-anchor="middle">
+    <text x="110" y="75" font-weight="bold" font-size="18">Editor</text>
+    <text x="110" y="135">conversation</text><text x="110" y="165">approvals</text><text x="110" y="195">forms</text>
+    <text x="465" y="75" font-weight="bold" font-size="18">robot_lab-acp</text>
+    <text x="465" y="135">sessions</text><text x="465" y="165">hooks</text><text x="465" y="195">cancel</text>
+    <text x="760" y="75" font-weight="bold" font-size="18">robot_lab</text>
+    <text x="760" y="135">robots</text><text x="760" y="165">networks</text><text x="760" y="195">tools, MCP</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="2" fill="none">
+    <path d="M204 110H364" marker-end="url(#a)"/><path d="M366 165H206" marker-end="url(#a)"/>
+    <path d="M204 220H364" marker-start="url(#a)" marker-end="url(#a)"/>
+    <path d="M564 110H674" marker-end="url(#a)"/><path d="M676 165H566" marker-end="url(#a)"/>
+  </g>
+  <g fill="#94a3b8" text-anchor="middle" font-size="13">
+    <text x="285" y="100">prompt, cancel</text><text x="285" y="155">text, tools, plan</text><text x="285" y="210">permission, answers</text>
+    <text x="619" y="100">run</text><text x="619" y="155">hooks, chunks</text>
+  </g>
+</svg>
